@@ -27,7 +27,7 @@ jobs:
           - version: 'nightly'
             os: macOS-latest  # Skip nightly on macOS (too slow)
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Configure Git
         run: |
